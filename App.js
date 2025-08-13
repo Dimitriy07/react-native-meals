@@ -23,6 +23,7 @@ export default function App() {
           <Stack.Screen
             name="MealsCategories"
             component={CategoriesScreen}
+            options={{ title: "All Categories" }}
             // options={({ route, navigation }) => {
             //   const catId = route.params.categoryId;
             //   return {

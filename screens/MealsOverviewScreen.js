@@ -10,11 +10,9 @@ function MealsOverviewScreen({ route, navigation }) {
   });
 
   useLayoutEffect(() => {
-    const categoryTitle = CATEGORIES.find((category) => {
-      category.id === catId;
-    });
+    const categoryTitle = CATEGORIES.find((category) => category.id === catId);
     navigation.setOptions({
-      title: categoryTitle,
+      title: categoryTitle.title,
     });
   }, [catId, navigation]);
 
